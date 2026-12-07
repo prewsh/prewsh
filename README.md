@@ -37,7 +37,7 @@ Hi, I'm Precious. Most of my work right now sits around AI agents, MCP, and what
 
 <p>
 <a href="https://designing-for-unknown-resources.woodsygoat512.chatgpt.site/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/talk-nairobi-dark.png"><img alt="My Deployment Succeeded and My Controller Said It Failed: Designing for UNKNOWN in MCP. MCP Dev Summit, Nairobi, 2026" src="assets/cards/talk-nairobi-light.png" width="32%"></picture></a>
-<a href="https://prewsh.github.io/precious-ngwube-portfolio/#talks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/talk-lagos-dark.png"><img alt="Same Model, Different Results: Debugging Reproducibility in AI. DevFest Lagos, 2026" src="assets/cards/talk-lagos-light.png" width="32%"></picture></a>
+<a href="https://www.linkedin.com/feed/update/urn:li:activity:7533085171214987264/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/talk-lagos-dark.png"><img alt="Same Model, Different Results: Debugging Reproducibility in AI. DevFest Lagos, 2026" src="assets/cards/talk-lagos-light.png" width="32%"></picture></a>
 <a href="https://gdg-enugu-talk-resources.woodsygoat512.chatgpt.site/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/talk-enugu-dark.png"><img alt="Should AI Agents Be Allowed to Touch Production Infrastructure? DevFest Enugu, 2026" src="assets/cards/talk-enugu-light.png" width="32%"></picture></a>
 </p>
 
