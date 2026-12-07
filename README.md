@@ -32,7 +32,7 @@ I also founded [Prompt Africa](https://promptafrica.substack.com), where I publi
 
 ## Talks
 
-- **Designing for UNKNOWN in MCP**, MCP Developers Summit, Nairobi, 2026
+- **My Deployment Succeeded and My Controller Said It Failed: Designing for UNKNOWN in MCP**, MCP Dev Summit, Nairobi, 2026 ([recording](https://www.youtube.com/live/BOlf10RUB4s?t=18481))
 - **Same Model, Different Results: Debugging Reproducibility in AI**, GDG Lagos, 2026
 - **Should AI Agents Be Allowed to Touch Production Infrastructure?**, GDG DevFest Enugu, 2026
 
